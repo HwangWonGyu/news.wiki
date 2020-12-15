@@ -1,1 +1,3 @@
-Welcome to the news wiki!
+#News
+
+###여러 언론사의 뉴스를 한눈에 모아서 볼 수 있는 웹 사이트 입니다.
